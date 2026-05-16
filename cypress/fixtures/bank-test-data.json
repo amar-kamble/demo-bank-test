@@ -1,0 +1,92 @@
+{
+  "customers": {
+    "primary": {
+      "name": "Asha Rao",
+      "email": "asha.rao@example.com",
+      "phone": "5550101111",
+      "dob": "1992-04-12",
+      "status": "Active"
+    },
+    "updated": {
+      "name": "Asha Rao",
+      "email": "asha.rao@example.com",
+      "phone": "5550199999",
+      "dob": "1992-04-12",
+      "status": "KYC Pending"
+    },
+    "xss": {
+      "name": "<img src=x onerror=\"window.__xssCustomer=1\">",
+      "email": "xss.customer@example.com",
+      "phone": "5550202020",
+      "dob": "1991-01-01",
+      "status": "Active"
+    }
+  },
+  "accounts": {
+    "primary": {
+      "accountType": "Savings",
+      "balance": 2500,
+      "openedAt": "2026-01-05",
+      "status": "Open"
+    },
+    "updated": {
+      "accountType": "Savings",
+      "balance": 3200,
+      "openedAt": "2026-01-05",
+      "status": "Dormant"
+    }
+  },
+  "fixedDeposits": {
+    "primary": {
+      "amount": 10000,
+      "tenureMonths": 12,
+      "interestRate": 6.5,
+      "startDate": "2026-02-01",
+      "status": "Booked"
+    },
+    "updated": {
+      "amount": 12000,
+      "tenureMonths": 18,
+      "interestRate": 6.75,
+      "startDate": "2026-02-01",
+      "status": "Matured"
+    }
+  },
+  "investments": {
+    "primary": {
+      "product": "Mutual Fund",
+      "amount": 4500,
+      "riskLevel": "Medium",
+      "status": "Active"
+    },
+    "updated": {
+      "product": "Bonds",
+      "amount": 4800,
+      "riskLevel": "Low",
+      "status": "Paused"
+    }
+  },
+  "reports": {
+    "primary": {
+      "reportName": "Daily Position",
+      "reportType": "Portfolio",
+      "fromDate": "2026-01-01",
+      "toDate": "2026-12-31",
+      "status": "Ready"
+    },
+    "updated": {
+      "reportName": "Daily Position",
+      "reportType": "Portfolio",
+      "fromDate": "2026-01-01",
+      "toDate": "2026-12-31",
+      "status": "Reviewed"
+    },
+    "xss": {
+      "reportName": "<script>window.__xssReport=1</script>",
+      "reportType": "Portfolio",
+      "fromDate": "2026-01-01",
+      "toDate": "2026-12-31",
+      "status": "Ready"
+    }
+  }
+}
